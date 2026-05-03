@@ -1,0 +1,7 @@
+spade
+scapy
+requests
+beautifulsoup4
+bandit
+python-nmap
+playwright
